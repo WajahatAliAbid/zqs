@@ -1,6 +1,6 @@
 module github.com/WajahattAliAbid/zqs
 
-go 1.22.0
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.30.5
@@ -36,5 +36,5 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	golang.org/x/sys v0.16.0 // indirect
 	golang.org/x/term v0.16.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
